@@ -1,5 +1,5 @@
 # Campaign Companion
-### [Iteration 1](iteration1):
+### [Iteration 1](Iteration1):
 #### Planning  
 Pain Points and Features  
   **What do I need as a player?**      
