@@ -85,4 +85,5 @@ In my mind I would be picking up this app to supplement the dnd I already do
 # Design
 ![Character](https://imgur.com/4YdgQza)
 ![NPC's and logs](https://imgur.com/o4N2c8U)
-![NPC's and logs](https://imgur.com/NYzqQsH)
+![map](https://imgur.com/NYzqQsH) 
+![fonts and colours](https://imgur.com/3IL4G8h)
