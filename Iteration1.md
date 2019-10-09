@@ -52,8 +52,8 @@ Viewing story so far 2
 Calendar to book next game 3  
 Virtual dice 3  
 Theres already heaps of really good (free) tools for that (viewing characters)  
-I mean technically it would be somthing youd already have if you were converting to use this new app  
-In my mind I would be picking up this app to supliment the dnd I already do  
+I mean technically it would be something you'd already have if you were converting to use this new app  
+In my mind I would be picking up this app to supplement the dnd I already do  
 
 >Yeah I think stats most important, maybe in combat and out of combat ones? Then seeing equipment and maps  
 
@@ -64,8 +64,8 @@ In my mind I would be picking up this app to supliment the dnd I already do
    - About: class/level, race, background
    - Stats: Armour class, iniative, speed (ft), proficiency bonus, ability scores
    - Skills: proficient, others
-   - Spells, cantrips and invoccations: learned
-   - Possesions: Armour, weapons, tools, money   
+   - Spells, cantrips and invocations: learned
+   - Possessions: Armour, weapons, tools, money   
    - Extended Features:
       - About: alignment, appearance, personality, allies/enemies/family
       - Stats: inspiration, saving throws, passive wisdom perception
@@ -78,9 +78,9 @@ In my mind I would be picking up this app to supliment the dnd I already do
    - Extended Features:
       - Then 3 layers deep and types dunes, swamp, galactic, mineral cave, mines, beaches, lakes sky, underwater...), infastructure such as buildings, interactive monuments statues/wells/trees, and initials for characters who dwel in the tile, pins for characters and destination/origin. 
       - (Filters may be needed ot view map).  
-- Log of episode so far filled in by anyone. (In future allow taggings charcters and NPC's and places)
+- Log of episode so far filled in by anyone. (In future allow taggings characters and NPC's and places)
 - Calendar to book next game with exportable .ics (iCalendar) file.
-- Virtual dice (d4,d6, d8,d10,d12,d20) with option to choose how many youd like to roll at same time in the future.
+- Virtual dice (d4,d6, d8,d10,d12,d20) with option to choose how many you'd like to roll at same time in the future.
 
-#Design
-
+# Design
+![Character](https://imgur.com/a/sQekpfY)
