@@ -83,7 +83,7 @@ In my mind I would be picking up this app to supplement the dnd I already do
 - Virtual dice (d4,d6, d8,d10,d12,d20) with option to choose how many you'd like to roll at same time in the future.
 
 # Design
-![Character](https://imgur.com/4YdgQza)
-![NPC's and logs](https://imgur.com/o4N2c8U)
-![map](https://imgur.com/NYzqQsH) 
-![fonts and colours](https://imgur.com/3IL4G8h)
+![Character](https://i.imgur.com/4YdgQza.png)
+![NPC's and logs](https://imgur.com/o4N2c8U.png)
+![map](https://imgur.com/NYzqQsH.png) 
+![fonts and colours](https://imgur.com/3IL4G8h.png)
